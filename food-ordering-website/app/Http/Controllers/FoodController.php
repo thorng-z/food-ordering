@@ -9,7 +9,7 @@ use App\Models\Food;
 class FoodController extends Controller
 {
    public function index(){
-        $foods = Food::all('category')->get();
+        $foods = Food::all();
         return view('Foods', compact('foods'));
     }
 
